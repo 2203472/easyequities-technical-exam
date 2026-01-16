@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS          PORTS                            NAMES
+44592770b11d   nginx:1.27.4         "/docker-entrypoint.…"   3 minutes ago    Up 3 minutes    80/tcp                           exam-health-checker
+32b446d87585   nginx:1.27.4         "/docker-entrypoint.…"   3 minutes ago    Up 3 minutes    0.0.0.0:8081->80/tcp             exam-web-server
+4a34f527e110   gitea/gitea:1.22.6   "/usr/bin/entrypoint…"   28 minutes ago   Up 28 minutes   22/tcp, 0.0.0.0:3000->3000/tcp   gitea

@@ -1,0 +1,45 @@
+[
+    {
+        "Name": "exam-network",
+        "Id": "d2fe83f40a5a3ea72bc1fa224f1ad8e05d00f2f1c8918434e340acb1cc658ebb",
+        "Created": "2026-01-15T17:55:37.797151485Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "192.168.96.0/20",
+                    "Gateway": "192.168.96.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "32b446d87585a913ea3bdaba86c1d3bfcdb70b81faee3fa811d93711f2be6dcf": {
+                "Name": "exam-web-server",
+                "EndpointID": "4e51a4cb255668f5b21fa488425be40e1ca23238c58f0eee5a588e11f2f693bf",
+                "MacAddress": "02:42:c0:a8:60:02",
+                "IPv4Address": "192.168.96.2/20",
+                "IPv6Address": ""
+            },
+            "44592770b11d2459bdfbb56f87cc9ed8347b28fdd11a40eade7bebba2314bd6e": {
+                "Name": "exam-health-checker",
+                "EndpointID": "97fc305719b636930d86106aa80b0d3e28094f0967af81d122aded5924f2c257",
+                "MacAddress": "02:42:c0:a8:60:03",
+                "IPv4Address": "192.168.96.3/20",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {}
+    }
+]

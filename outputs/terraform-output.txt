@@ -1,0 +1,5 @@
+docker_network_id = "d2fe83f40a5a3ea72bc1fa224f1ad8e05d00f2f1c8918434e340acb1cc658ebb"
+health_check_container_id = "44592770b11d2459bdfbb56f87cc9ed8347b28fdd11a40eade7bebba2314bd6e"
+nginx_container_id = "32b446d87585a913ea3bdaba86c1d3bfcdb70b81faee3fa811d93711f2be6dcf"
+repository_clone_url = "http://localhost:3000/test_admin/terraform-docker-exam.git"
+repository_html_url = "http://localhost:3000/test_admin/terraform-docker-exam"
